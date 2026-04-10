@@ -1,0 +1,24 @@
+{
+  "name": "com.thinktedlab.GLBoardPackage",
+  "version": "1.0.0",
+  "displayName": "GLBoard Package",
+  "description": "Modulo de captura de dados do GLBoard.",
+  "unity": "2021.3",
+  "unityRelease": "f1",
+  "documentationUrl": "",
+  "changelogUrl": "",
+  "licensesUrl": "",
+  "dependencies": {
+  },
+  "keywords": [
+    "unity",
+    "tools",
+    "game-dev",
+    "thinkted"
+  ],
+  "author": {
+    "name": "ThinkTEd Lab",
+    "email": "thinkted@uea.edu.br",
+    "url": "https://thinktedlab.org/"
+  }
+}
